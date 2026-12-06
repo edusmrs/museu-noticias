@@ -1,0 +1,195 @@
+/* Estilo único do sistema: fundo claro, uma cor de destaque (marrom) e nada além do necessário. */
+
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #f6f5f3;
+    -cor-destaque: #8a4b2a;
+}
+
+.fundo {
+    -fx-background-color: #f6f5f3;
+}
+
+/* ---------- Textos ---------- */
+
+.titulo {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #222222;
+}
+
+.secao-titulo {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #222222;
+}
+
+.form-titulo {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 6 0;
+}
+
+.rotulo {
+    -fx-font-size: 12px;
+    -fx-text-fill: #555555;
+}
+
+.texto-suave {
+    -fx-text-fill: #888888;
+}
+
+.erro {
+    -fx-text-fill: #b3261e;
+}
+
+/* ---------- Botões ---------- */
+
+.button {
+    -fx-background-color: white;
+    -fx-border-color: #d6d3cf;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 6 14;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #f0eeeb;
+}
+
+.botao-principal {
+    -fx-background-color: -cor-destaque;
+    -fx-border-color: -cor-destaque;
+    -fx-text-fill: white;
+}
+
+.botao-principal:hover {
+    -fx-background-color: #733d21;
+}
+
+/* ---------- Caixas ---------- */
+
+.cartao, .formulario {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #e8e5e1;
+    -fx-border-radius: 8;
+}
+
+.cartao {
+    -fx-padding: 32;
+}
+
+.formulario {
+    -fx-padding: 16;
+}
+
+.conteudo {
+    -fx-padding: 24;
+}
+
+.scroll-pane, .scroll-pane > .viewport {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+/* ---------- Menu lateral ---------- */
+
+.menu {
+    -fx-background-color: white;
+    -fx-border-color: transparent #e8e5e1 transparent transparent;
+    -fx-padding: 24 12 16 12;
+}
+
+.menu-titulo {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -cor-destaque;
+}
+
+.menu-usuario {
+    -fx-font-weight: bold;
+}
+
+.botao-menu {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-alignment: center-left;
+    -fx-padding: 8 12;
+}
+
+.botao-menu:hover {
+    -fx-background-color: #f3efe9;
+}
+
+.botao-menu.ativo {
+    -fx-background-color: #f3e6dc;
+    -fx-text-fill: -cor-destaque;
+    -fx-font-weight: bold;
+}
+
+/* ---------- Feed ---------- */
+
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: #e8e5e1;
+    -fx-border-radius: 6;
+    -fx-padding: 14;
+}
+
+.card:hover {
+    -fx-border-color: #c9a58c;
+}
+
+.card-destaque {
+    -fx-border-color: #e8e5e1 #e8e5e1 #e8e5e1 -cor-destaque;
+    -fx-border-width: 1 1 1 4;
+}
+
+.card-info {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -cor-destaque;
+}
+
+.card-titulo {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #222222;
+}
+
+.card-resumo {
+    -fx-text-fill: #555555;
+}
+
+.selo {
+    -fx-background-color: -cor-destaque;
+    -fx-background-radius: 10;
+    -fx-text-fill: white;
+    -fx-font-size: 10px;
+    -fx-padding: 2 8;
+}
+
+/* ---------- Notícia completa ---------- */
+
+.detalhe-titulo {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #222222;
+}
+
+.detalhe-resumo {
+    -fx-font-size: 15px;
+    -fx-font-style: italic;
+    -fx-text-fill: #555555;
+}
+
+.detalhe-texto {
+    -fx-font-size: 14px;
+    -fx-line-spacing: 4px;
+    -fx-text-fill: #333333;
+}

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane styleClass="fundo" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="inf.fontoura.noticias.controller.CadastroController">
+    <VBox maxHeight="-Infinity" maxWidth="380.0" spacing="8.0" styleClass="cartao">
+        <Label styleClass="titulo" text="Criar conta"/>
+        <Label styleClass="texto-suave" text="Acompanhe as notícias do Museu Treze de Maio" wrapText="true"/>
+
+        <Label styleClass="rotulo" text="Nome">
+            <VBox.margin>
+                <Insets top="16.0"/>
+            </VBox.margin>
+        </Label>
+        <TextField fx:id="txtNome"/>
+
+        <Label styleClass="rotulo" text="E-mail"/>
+        <TextField fx:id="txtEmail" promptText="seu@email.com"/>
+
+        <Label styleClass="rotulo" text="Senha (mínimo 6 caracteres)"/>
+        <PasswordField fx:id="txtSenha"/>
+
+        <Label styleClass="rotulo" text="Confirmar senha"/>
+        <PasswordField fx:id="txtConfirmar" onAction="#onCadastrar"/>
+
+        <Label fx:id="lblErro" styleClass="erro" wrapText="true"/>
+
+        <Button defaultButton="true" maxWidth="Infinity" onAction="#onCadastrar" styleClass="botao-principal" text="Cadastrar"/>
+        <Hyperlink onAction="#onVoltar" text="Já tenho conta"/>
+    </VBox>
+</StackPane>

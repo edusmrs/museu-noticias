@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="16.0" styleClass="conteudo" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="inf.fontoura.noticias.controller.FeedController">
+    <HBox alignment="CENTER_LEFT" spacing="8.0">
+        <Label styleClass="secao-titulo" text="Notícias"/>
+        <Label fx:id="lblTotal" styleClass="texto-suave"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <ComboBox fx:id="cbCategoria" onAction="#onBuscar" prefWidth="190.0"/>
+        <TextField fx:id="txtBusca" onAction="#onBuscar" prefWidth="200.0" promptText="Buscar por palavra-chave"/>
+        <Button onAction="#onBuscar" styleClass="botao-principal" text="Buscar"/>
+        <Button onAction="#onLimpar" text="Limpar"/>
+    </HBox>
+
+    <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS">
+        <VBox fx:id="listaNoticias" spacing="12.0"/>
+    </ScrollPane>
+</VBox>

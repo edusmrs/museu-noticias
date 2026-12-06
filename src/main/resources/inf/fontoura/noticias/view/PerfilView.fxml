@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="16.0" styleClass="conteudo" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="inf.fontoura.noticias.controller.PerfilController">
+    <Label styleClass="secao-titulo" text="Meu perfil"/>
+
+    <HBox spacing="16.0">
+        <VBox maxHeight="-Infinity" prefWidth="320.0" spacing="6.0" styleClass="formulario">
+            <Label styleClass="form-titulo" text="Meus dados"/>
+            <Label styleClass="rotulo" text="Nome"/>
+            <TextField fx:id="txtNome"/>
+            <Label styleClass="rotulo" text="E-mail"/>
+            <TextField fx:id="txtEmail"/>
+            <Label styleClass="rotulo" text="Perfil"/>
+            <Label fx:id="lblPerfil"/>
+            <Button onAction="#onSalvarDados" styleClass="botao-principal" text="Salvar dados"/>
+        </VBox>
+
+        <VBox maxHeight="-Infinity" prefWidth="320.0" spacing="6.0" styleClass="formulario">
+            <Label styleClass="form-titulo" text="Alterar senha"/>
+            <Label styleClass="rotulo" text="Senha atual"/>
+            <PasswordField fx:id="txtSenhaAtual"/>
+            <Label styleClass="rotulo" text="Nova senha"/>
+            <PasswordField fx:id="txtNovaSenha"/>
+            <Label styleClass="rotulo" text="Confirmar nova senha"/>
+            <PasswordField fx:id="txtConfirmar"/>
+            <Button onAction="#onAlterarSenha" styleClass="botao-principal" text="Alterar senha"/>
+        </VBox>
+    </HBox>
+</VBox>

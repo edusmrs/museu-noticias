@@ -1,0 +1,12 @@
+# Credenciais do banco (cada um cria o seu a partir do db.properties.example)
+db.properties
+
+# Maven / IntelliJ
+target/
+.idea/
+*.iml
+out/
+
+# Sistema
+.DS_Store
+Thumbs.db
